@@ -4,18 +4,19 @@ date: 2026-08-14T00:00:00Z
 draft: false
 ---
 
-Hi, I'm Alexander - a DevOps engineer with 5 years of experience.
+Hi, I'm Alexander - a DevOps engineer with 5+ years in operations, working on AWS and Kubernetes since 2023.
 
 This blog is itself a production-grade infrastructure project. Every post is an opportunity to explore real architecture decisions, not just toy examples.
 
 **What you'll find here:**
 
-- **Cloud Architecture** - AWS, serverless, edge computing
-- **Infrastructure as Code** - Terraform, Terragrunt, CDK
-- **CI/CD** - GitHub Actions, GitLab CI, ArgoCD, GitOps
-- **Kubernetes** - EKS, Helm, service mesh
-- **Security** - IAM, OIDC, zero-trust patterns
-- **Observability** - monitoring, logging, tracing at scale
+- **AWS** - EKS, RDS, MSK, networking, serverless static hosting
+- **Infrastructure as Code** - Terraform, Ansible
+- **CI/CD & GitOps** - GitLab CI, GitHub Actions, Argo CD, Argo Rollouts
+- **Kubernetes** - EKS, Helm, Karpenter, KEDA
+- **Security** - IAM, OIDC, policy as code with Kyverno, signed images
+- **Observability** - Prometheus, Grafana, Loki, SLOs and alerting
+- **Reliability & Cost** - incident response, DORA metrics, FinOps
 
 ---
 

@@ -57,7 +57,7 @@ The `ADMIN_TOKEN` and SMTP credentials live in the templated `.env` file, which 
 
 ## Monitoring From Day One
 
-It's tempting to skip monitoring on a "just a homelab" service and add it later once something breaks. I didn't want to build that habit, because it's the same habit that causes outages at work. So from the first deploy, every host runs `node_exporter` and `cadvisor`, logs ship to Loki via Promtail, and there's a single Grafana dashboard per host showing container health and resource usage. Alertmanager routes a "container down" or "disk over 85%" alert to a webhook on my phone. It's a fraction of the observability stack I run in production, but the shape is identical: metrics, logs, and alerts, not just a service quietly running until it isn't.
+It's tempting to skip monitoring on a "just a homelab" service and add it later once something breaks. I didn't want to build that habit, because it's the same habit that causes outages at work. So from the first deploy, every host runs `node_exporter` and `cadvisor`, logs ship to Loki via Promtail, and there's a single Grafana dashboard per host showing container health and resource usage. Alertmanager routes a "container down" or "disk over 85%" alert to a webhook on my phone. It's a fraction of what a production observability stack looks like, but the shape is identical: metrics, logs, and alerts, not just a service quietly running until it isn't.
 
 ## What I'd Do Differently
 

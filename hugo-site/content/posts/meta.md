@@ -94,7 +94,7 @@ Traditional static hosting requires `s3:GetObject` for `*Principal`. Not here. T
 
 ## Cost Breakdown
 
-This entire setup costs **~$0.50/month** for low traffic:
+This entire setup costs **~$0.63/month** for low traffic:
 
 | Service | Cost |
 |---------|------|
