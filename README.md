@@ -274,21 +274,6 @@ cloud engineering judgment than blindly adding WAF because a tutorial had it.
 └── README.md                       # This file
 ```
 
-## LinkedIn / CV Talking Points
-
-> **"Built a production-grade personal blog with 100% serverless architecture on AWS."**
-
-- **Infrastructure as Code**: Entire AWS stack defined in Terraform (9 modules, 350+ lines HCL)
-- **State Management**: S3 backend remote state (industry standard, not local)
-- **GitOps-style Pipeline**: Two GitHub Actions workflows — `infra.yml` runs `terraform plan` on PRs and `apply` on merge; `deploy-content.yml` handles content deploys with a separate least-privilege IAM role
-- **Zero-trust security**: S3 bucket fully private, CloudFront OAC only, no static credentials
-- **Passwordless CI/CD**: GitHub Actions assumes IAM roles via OIDC (no AWS keys stored anywhere)
-- **Security Headers**: HSTS (2 year), CSP, X-Frame-Options, X-Content-Type-Options applied at CloudFront edge
-- **Cost-effective**: ~$0–2/month at low traffic (no WAF, minimal S3+CloudFront usage)
-- **Cost Control**: AWS Budgets alert sends email when monthly spending exceeds a configurable threshold
-- **Observability**: CloudWatch dashboard + error rate alarm
-- **Security Decision Record**: Evaluated WAF vs. billing alerts for a CloudFront+S3 static origin; chose billing alerts based on threat-model analysis
-
 ## License
 
 MIT
